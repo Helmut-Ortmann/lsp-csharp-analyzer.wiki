@@ -37,6 +37,16 @@ See also [Microsoft syntax description](https://msdn.microsoft.com/en-us/library
    - Wildcards are allowed at the beginning or at the end
    - hoReverse puts the Wildcard always at string end.
 
+### Fields
+
+- Intern
+  - The internal reprasentation
+- Name
+  - The symbol name
+- Kind
+  - The LSP values according to 'SymbolKind'
+  - Function, Variable, File,..   
+
 
 
 
