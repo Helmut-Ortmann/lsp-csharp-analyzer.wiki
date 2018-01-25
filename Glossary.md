@@ -5,11 +5,14 @@ I like a common understanding. Often people from different domains and history a
 I would appreciate if you send me your knowledge for this glossary.
 
  
-| Term      | Meaning |
-|------     |---------|
-| LSP       | [Language Server protocol](https://microsoft.github.io/language-server-protocol/) |
-| Project   | The root directory my current project is currently working in.                    |
-| Workspace | The root directory the language server currently analyze code or whatever         |
+| Term            | Meaning |
+|------           |---------|
+| JSON-RPC        | LSP user [JSON-RPC](http://www.jsonrpc.org/specification) / [Wiki](https://de.wikipedia.org/wiki/JSON-RPC) to communicate with the language server.          |
+| Language Server | A language server provides language related services to relieve editors from language specic things. To allow this Microsoft develops the [LSP](https://microsoft.github.io/language-server-protocol/) to standarize communication and features, See: Example [Language Server](https://code.visualstudio.com/docs/extensions/example-language-server) and [Current Implementations](http://langserver.org/)|
+| LSP             | [Language Server Protocol](https://microsoft.github.io/language-server-protocol/). It defines protocol and services to ease Editor development. On low level often proccesses with NamedPiped or Stdio are used. |
+| Project         | The root directory my current project is currently working in.                    |
+| RPC             | Remote Procedure Call                                                             |
+| Workspace       | The root directory the language server currently analyze code or whatever         |
 
 
 
