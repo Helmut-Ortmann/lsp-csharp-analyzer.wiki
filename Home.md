@@ -8,7 +8,7 @@ A windows C# GUI to analyse code with the help of a Language Server. LSP Analyze
 ## Goals
 
 - Have a GUI to play with [LSP](https://microsoft.github.io/language-server-protocol/) and language servers
-- Get experiences with LSP [LSP](https://microsoft.github.io/language-server-protocol/)
+- Get experiences with [LSP](https://microsoft.github.io/language-server-protocol/)
 - Analyze code
   - Required Interfaces
   - Provided Interfaces
@@ -21,15 +21,39 @@ LSP Analyzer supports the following features:
 - GUI
   - Grid
   - Filter
-  - Open in Editor 
+  - Open implementation in Editor
+  - Copy names to clipboard 
 - Choose language server
 - Choose wokspace with code or whatever
+  - Capabilities
+    - Server
+    - Client  
   - Symbol
   - Search gloabl
   - Reference
   - Highlight
   - Hover
 
+## First steps
+
+1.  Install and build [CQuery C/C++ language server](https://github.com/cquery-project/cquery)
+1.  Enter full path of server.exe 
+2.  Enter full path of your code workspace
+3.  Click: Initialize Server
+4.  Enter a symbol  (e.g. 'sens' or '*sens' or '%sens')
+5.  LSP Analyzer shows you all the matching symbols in the workspace
+6.  Select a row and play 
+
+
+## Supported Servers
+
+-  [CQuery C/C++ language server](https://github.com/cquery-project/cquery)
+-  Servers with stdio protocol
+-  The basic framework [CQuery C/C++ language server](https://github.com/cquery-project/cquery) supports all types
+
+## Feedback
+
+I appreciate feedback and advices!!!
 
 ## Reference 
 

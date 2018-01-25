@@ -1,0 +1,32 @@
+# Installation
+
+
+## Prerequisites
+
+- Windows 
+- .net framwork (4.6.1)
+- Microsoft Visual Studio, community edition
+- [OmniSharp/csharp-language-server-protocol](https://github.com/OmniSharp/csharp-language-server-protocol), the C# LSP framework
+  - Use shipped sources from LSP Analyser or
+  - Update projects from original repository:
+    -  Client
+    - JsonRpc
+    - Protocol
+    - Server   
+-  Language Server
+    -  [CQuery C/C++ language server](https://github.com/cquery-project/cquery)
+       - Install
+       - See: BuildCQueryLanguageServer.bat
+         - Build CQuery
+         - Document prerequisites
+- LSP Analyzer
+  - Build and run    
+
+
+
+
+## Reference 
+
+- [CQuery C/C++ language server](https://github.com/cquery-project/cquery)
+- [Language Server Protocol](https://microsoft.github.io/language-server-protocol/)
+- [OmniSharp/csharp-language-server-protocol](https://github.com/OmniSharp/csharp-language-server-protocol), the C# implementation of LSP here used
