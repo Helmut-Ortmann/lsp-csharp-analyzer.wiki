@@ -1,4 +1,4 @@
 * [Filter](filter)
-* [Gui](Guit)
+* [Gui](Gui)
 * [Home](home)
 * [Installation](installation)

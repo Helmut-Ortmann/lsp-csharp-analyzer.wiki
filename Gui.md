@@ -1,6 +1,9 @@
 # GUI
 
 
+![](images/LspAnalyzer.png)
+
+
 ## Client Capability
 
 Shows the current Client Capabilities.
@@ -31,6 +34,8 @@ Usually you:
 ## Document Symbol
 
 ## Context
+
+In the grids you can use context menu for seleted rows to:
 
 - Open line with VS Code
 - Copy Names of selected lines to Clipboard
