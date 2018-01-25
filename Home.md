@@ -9,7 +9,9 @@ A windows C# GUI to analyse code with the help of a Language Server. LSP Analyze
 
 - Have a GUI to play with [LSP](https://microsoft.github.io/language-server-protocol/) and language servers
 - Get experiences with [LSP](https://microsoft.github.io/language-server-protocol/)
+- Analyze language server
 - Analyze code
+  - Symbols
   - Required Interfaces
   - Provided Interfaces
   - Connect an UML tool with code
@@ -18,9 +20,9 @@ A windows C# GUI to analyse code with the help of a Language Server. LSP Analyze
 
 LSP Analyzer supports the following features:
 
-- GUI
+- [GUI](Gui)
   - Grid
-  - Filter
+  - [Filter](Filter)
   - Open implementation in Editor
   - Copy names to clipboard 
 - Choose language server
@@ -36,7 +38,7 @@ LSP Analyzer supports the following features:
 
 ## First steps
 
-1.  Install and build [CQuery C/C++ language server](https://github.com/cquery-project/cquery)
+1.  [Install and build [CQuery C/C++ language server](https://github.com/cquery-project/cquery)
 1.  Enter full path of server.exe 
 2.  Enter full path of your code workspace
 3.  Click: Initialize Server
