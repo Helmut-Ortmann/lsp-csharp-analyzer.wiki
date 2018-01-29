@@ -1,4 +1,4 @@
-* [SQLite database](Database)
+* [Database](Database)
 * [Filter](filter)
 * [Glossary](Glossary)
 * [Gui](Gui)
