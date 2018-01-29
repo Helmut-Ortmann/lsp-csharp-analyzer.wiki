@@ -4,6 +4,12 @@ Sometimes it's useful to analyse code. To do this LSP Analyzer can store symbols
 
 ![](images/SymbolDatabase.png)
 
+## Location
+
+Currently the SQListe database is fix at location:
+
+- c:\temp\DbSymbol.sqlite
+
 ## Known restrictions
 
 -  The language server has to support empty symbols to get all available symbols
