@@ -19,6 +19,7 @@ I would appreciate if you send me your knowledge for this glossary.
 
 ## Reference 
 
+- [Client Features explained](https://code.visualstudio.com/docs/extensionAPI/language-support), VS Code
 - [CQuery C/C++ language server](https://github.com/cquery-project/cquery)
 - [Current Implementations](http://langserver.org/)
 - [Example Language Server](https://code.visualstudio.com/docs/extensions/example-language-server)
