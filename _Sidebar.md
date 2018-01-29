@@ -1,5 +1,7 @@
+* [SQLite database](Database)
 * [Filter](filter)
 * [Glossary](Glossary)
 * [Gui](Gui)
 * [Home](home)
 * [Installation](installation)
+* [SQL Database](Database)

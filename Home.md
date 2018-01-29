@@ -15,6 +15,7 @@ A windows C# GUI to analyse code with the help of a Language Server. LSP Analyze
   - Required Interfaces
   - Provided Interfaces
   - Connect an UML tool with code
+- Store symbols in an [SQLite database](Database) for analyzing
 
 ## Features
 
