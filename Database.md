@@ -12,14 +12,6 @@ Currently the SQListe database is fix at location:
 
 ## Known restrictions
 
--  The language server has to support empty symbols to get all available symbols
-  -  [OmniSharp/csharp-language-server-protocol](https://github.com/OmniSharp/csharp-language-server-protocol) doesn't allow empty symbols
-    -  Fix: 
-       - Argument cannot be null, empty, or entirely composed of whitespace: 'query'
-       - Comment throw exception in case of empty string (it works)    
-
-
-
 
 
 ## Reference 
