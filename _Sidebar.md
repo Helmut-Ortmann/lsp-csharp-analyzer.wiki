@@ -6,4 +6,7 @@
 * [Gui](Gui)
 * [Home](home)
 * [Installation](installation)
+* Menu
+  * [Menu File](MenuFile)
+  * [Menu Help](MenuHelp)
 * [SQL Database](Database)

@@ -26,5 +26,8 @@ I would appreciate if you send me your knowledge for this glossary.
 - [JSON-RPC](http://www.jsonrpc.org/specification)
 - [JSON-RPC Wiki](https://de.wikipedia.org/wiki/JSON-RPC)
 - [Language Server Protocol](https://microsoft.github.io/language-server-protocol/)
+- Menu
+  - [Menu File](MenuFile)
+  - [Menu Help](MenuHelp)
 - [Microsoft filter syntax description](https://msdn.microsoft.com/en-us/library/system.data.datacolumn.expression%28v=vs.110%29.aspx?f=255&MSPPError=-2147217396).
 - [OmniSharp/csharp-language-server-protocol](https://github.com/OmniSharp/csharp-language-server-protocol), the C# implementation/framework of LSP here used
