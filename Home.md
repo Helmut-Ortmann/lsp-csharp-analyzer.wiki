@@ -16,6 +16,7 @@ A windows C# GUI to analyse code with the help of a Language Server. LSP Analyze
   - Provided Interfaces
   - Connect an UML tool with code
   - CQuery/Callers
+  - Macros
 - Store symbols in an [SQLite database](Database) for analyzing
 
 ## Features
@@ -37,8 +38,10 @@ LSP Analyzer supports the following features:
   - Reference
   - Highlight
   - Hover
-  - CQuery/Callers (see where a function is called)
-
+  - Additional
+    - CQuery/Callers (see where a function is called)
+    - Macros
+    
 ## First steps
 
 1.  Install and build [CQuery C/C++ language server](https://github.com/cquery-project/cquery)
