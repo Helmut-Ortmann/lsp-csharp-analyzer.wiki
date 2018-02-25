@@ -9,6 +9,16 @@ Here you find things I stumbled about. If you have experiences or correction don
 
 I admit, my knowledge about clang, C/C++ is limited.
 
+## Extensions
+
+### Symbol 
+
+- Macro 255
+
+### Function
+
+- Cquery/Callers Usage of a function
+
 ### clang arguments
 
 It tooks me a while to get a foreign C/C++ workspace running. After a lot of try and error I dentified parameters to start with. The easiest way if you have just a bunch of code is to create a '[.Query](#file-cquery)' file in your workspace root.
@@ -44,6 +54,7 @@ I got the parameters from the file '[project.cc](https://github.com/cquery-proje
 
 ## Reference 
 
+- [C# LSP Implementation](CsharpLsp)
 - [CQuery experiences](CQuery)
 - [CQuery C/C++ language server](https://github.com/cquery-project/cquery)
 - [Language Server Protocol](https://microsoft.github.io/language-server-protocol/)

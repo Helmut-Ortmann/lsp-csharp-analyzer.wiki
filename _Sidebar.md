@@ -1,3 +1,4 @@
+* [C# LSP Implementation](CsharpLsp)
 * [CQuery](CQuery)
 * [Database](Database)
 * [Filter](filter)
