@@ -41,7 +41,7 @@ LSP Analyzer supports the following features:
 
 ## First steps
 
-1.  [Install and build [CQuery C/C++ language server](https://github.com/cquery-project/cquery)
+1.  Install and build [CQuery C/C++ language server](https://github.com/cquery-project/cquery)
 1.  Enter full path of server.exe 
 2.  Enter full path of your code workspace
 3.  Click: Initialize Server
