@@ -49,6 +49,10 @@ LSP Analyzer supports the following features:
 5.  LSP Analyzer shows you all the matching symbols in the workspace
 6.  Select a row and play 
 
+## C# Server Protocol Implementation
+
+- [C# LSP Implementation](CsharpLsp)
+
 
 ## Supported Servers
 
@@ -62,6 +66,7 @@ I appreciate feedback and advices!!!
 
 ## Reference 
 
+- [C# LSP Implementation](CsharpLsp)
 - [Client Features explained](https://code.visualstudio.com/docs/extensionAPI/language-support), VS Code
 - [CQuery C/C++ language server](https://github.com/cquery-project/cquery)
 - [Language Server Protocol](https://microsoft.github.io/language-server-protocol/)
