@@ -42,6 +42,7 @@ I got the parameters from the file '[project.cc](https://github.com/cquery-proje
 
 [.CQuery](https://github.com/cquery-project/cquery/wiki/Getting-started#.cquery) File to put clang parameters into.
 
+See [clang arguments](#clang-arguments).
 ## Reference 
 
 - [CQuery experiences](CQuery)
