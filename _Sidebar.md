@@ -8,5 +8,7 @@
 * [Installation](installation)
 * Menu
   * [Menu File](MenuFile)
+  * [Menu Do](MenuDo)
   * [Menu Help](MenuHelp)
+* [Metrics](SQL DataBase)
 * [SQL Database](Database)

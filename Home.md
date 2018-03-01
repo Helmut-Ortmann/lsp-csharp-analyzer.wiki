@@ -4,6 +4,8 @@ A windows C# GUI to analyse code with the help of a Language Server. LSP Analyze
 
 ![](images/LspAnalyzer.png)
 
+It's possible to store the collected code information in an [SQLite database](Database) and analyze the code according to your needs.
+
 
 ## Goals
 
@@ -18,6 +20,7 @@ A windows C# GUI to analyse code with the help of a Language Server. LSP Analyze
   - CQuery/Callers
   - Macros
 - Store symbols in an [SQLite database](Database) for analyzing
+- Code Metrixs and Code Analyzis
 
 ## Features
 
@@ -40,6 +43,7 @@ LSP Analyzer supports the following features:
   - Hover
   - Additional
     - CQuery/Callers (see where a function is called)
+    - CQuery/Vars (see where a variable is used)
     - Macros
     
 ## First steps
@@ -75,5 +79,7 @@ I appreciate feedback and advices!!!
 - [Language Server Protocol](https://microsoft.github.io/language-server-protocol/)
 - Menu
   - [Menu File](MenuFile)
+  - [Menu Do](MenuDo)
   - [Menu Help](MenuHelp)
 - [OmniSharp/csharp-language-server-protocol](https://github.com/OmniSharp/csharp-language-server-protocol), the C# implementation of LSP here used
+- [SQLite database](Database)

@@ -57,5 +57,6 @@ You can [filter](Filter) the grid according to the column names.
 - [Language Server Protocol](https://microsoft.github.io/language-server-protocol/)
 - Menu
   - [Menu File](MenuFile)
+  - [Menu Do](MenuDo)
   - [Menu Help](MenuHelp)
 - [OmniSharp/csharp-language-server-protocol](https://github.com/OmniSharp/csharp-language-server-protocol), the C# implementation of LSP here used
