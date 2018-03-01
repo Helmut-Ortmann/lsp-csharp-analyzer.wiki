@@ -10,5 +10,5 @@
   * [Menu File](MenuFile)
   * [Menu Do](MenuDo)
   * [Menu Help](MenuHelp)
-* [Metrics](SQL DataBase)
+* [Metrics](Database)
 * [SQL Database](Database)
