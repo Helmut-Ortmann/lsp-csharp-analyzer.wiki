@@ -1,4 +1,4 @@
-# Menu File
+# Menu Do
 
 
 ![](images/MenuDo.png)
@@ -8,6 +8,8 @@ You can:
 - Code Metrics
   - Count of symbols found by kind
   - Usage of symbols found by kind
+    - Function call
+    - Variable usage 
 
 ![](images/MenuDoCodeMetrics.png) 
 
@@ -15,8 +17,12 @@ You can:
 
 Before you can analyze the code you have to generate the [SQLite database](Database) by:
 
-- Create Database
+- Buttons
+  - Create Database
+  - Gen Symbol DB
 
+
+![](images/GenerateSqlDatabase.png)
 
 ## Reference 
 
