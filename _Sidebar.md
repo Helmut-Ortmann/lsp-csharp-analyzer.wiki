@@ -11,4 +11,5 @@
   * [Menu Do](MenuDo)
   * [Menu Help](MenuHelp)
 * [Metrics](Database)
+* [Settings](Settings)
 * [SQL Database](Database)

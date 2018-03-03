@@ -49,8 +49,7 @@ LSP Analyzer supports the following features:
 ## First steps
 
 1.  Install and build [CQuery C/C++ language server](https://github.com/cquery-project/cquery)
-1.  Enter full path of server.exe 
-2.  Enter full path of your code workspace
+1.  [Set settings in Settings.Json](Settings.Json) 
 3.  Click: Initialize Server
 4.  Enter a symbol  (e.g. 'sens' or '*sens' or '%sens')
 5.  LSP Analyzer shows you all the matching symbols in the workspace
@@ -82,4 +81,5 @@ I appreciate feedback and advices!!!
   - [Menu Do](MenuDo)
   - [Menu Help](MenuHelp)
 - [OmniSharp/csharp-language-server-protocol](https://github.com/OmniSharp/csharp-language-server-protocol), the C# implementation of LSP here used
+- [Settings](Settings)
 - [SQLite database](Database)

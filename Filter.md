@@ -61,3 +61,5 @@ See also [Microsoft filter syntax description](https://msdn.microsoft.com/en-us/
   - [Menu Help](MenuHelp)
 - [Microsoft filter syntax description](https://msdn.microsoft.com/en-us/library/system.data.datacolumn.expression%28v=vs.110%29.aspx?f=255&MSPPError=-2147217396).
 - [OmniSharp/csharp-language-server-protocol](https://github.com/OmniSharp/csharp-language-server-protocol), the C# implementation of LSP here used
+- [Settings](Settings)
+- [SQLite database](Database)
