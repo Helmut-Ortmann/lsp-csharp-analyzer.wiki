@@ -34,3 +34,5 @@
   - [Menu Do](MenuDo)
   - [Menu Help](MenuHelp)
 - [OmniSharp/csharp-language-server-protocol](https://github.com/OmniSharp/csharp-language-server-protocol), the C# implementation of LSP here used
+- [Settings](Settings)
+- [SQLite database](Database)

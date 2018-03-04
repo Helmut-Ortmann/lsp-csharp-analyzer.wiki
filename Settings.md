@@ -18,7 +18,7 @@ You have to configure it once and then change only:
 
 ## Config parameters
 
-see file: Settings.Json
+see file: [Settings.Json](https://github.com/Helmut-Ortmann/lsp-csharp-analyzer/blob/master/LspAnalyzer/Settings.json)
 
 ## Storage
 

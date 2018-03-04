@@ -5,6 +5,10 @@ I use the [C/C++ CQuery](https://github.com/cquery-project/cquery) language serv
 
 ## Tips
 
+See the CQuery Settings in CQuery Settings dialog, Contributions:
+
+![](images/CQuerySettings.png)
+
 Here you find things I stumbled about. If you have experiences or correction don't hesitate to contact me.
 
 I admit, my knowledge about clang, C/C++ is limited.
@@ -13,11 +17,13 @@ I admit, my knowledge about clang, C/C++ is limited.
 
 ### Symbol 
 
+- Alias 254
 - Macro 255
 
 ### Function
 
 - Cquery/Callers Usage of a function
+- CQuery/Vars Usage of variables
 
 ### clang arguments
 
