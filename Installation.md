@@ -29,6 +29,8 @@
 
 - [CQuery C/C++ language server](https://github.com/cquery-project/cquery)
 - [Language Server Protocol](https://microsoft.github.io/language-server-protocol/)
+- [Feature required/provided)](Feature)
+- [Filter](filter)
 - Menu
   - [Menu File](MenuFile)
   - [Menu Do](MenuDo)

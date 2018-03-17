@@ -1,6 +1,7 @@
 * [C# LSP Implementation](CsharpLsp)
 * [CQuery](CQuery)
 * [Database](Database)
+* [Features (required/provided)](Feature)
 * [Filter](filter)
 * [Glossary](Glossary)
 * [Gui](Gui)

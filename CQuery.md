@@ -28,11 +28,12 @@ I admit, my knowledge about clang, C/C++ is limited.
 ### clang arguments
 
 It tooks me a while to get a foreign C/C++ workspace running. After a lot of try and error I dentified parameters to start with. The easiest way if you have just a bunch of code is to create a '[.Query](#file-cquery)' file in your workspace root.
-I got the parameters from the file '[project.cc](https://github.com/cquery-project/cquery/blob/master/src/project.cc)' and as if by magic CQuery works.
+I got the parameters from the file '[project.cc](https://github.com/cquery-project/cquery/blob/master/src/project.cc)' and as if by magic CQuery works. If it related to this parameters? Whow knows?
 
-    clang++
+    %clang++
+    %C -std=gnu11
+    %cpp -std=gnu++14
     -xc
-    -std=gnu11
     # possible values see in 
     # - project.cc
     -Wno-unknown-warning-option
@@ -63,6 +64,8 @@ I got the parameters from the file '[project.cc](https://github.com/cquery-proje
 - [C# LSP Implementation](CsharpLsp)
 - [CQuery experiences](CQuery)
 - [CQuery C/C++ language server](https://github.com/cquery-project/cquery)
+- [Feature required/provided)](Feature)
+- [Filter](filter)
 - [Language Server Protocol](https://microsoft.github.io/language-server-protocol/)
 - Menu
   - [Menu File](MenuFile)

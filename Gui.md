@@ -54,6 +54,8 @@ You can [filter](Filter) the grid according to the column names.
 
 - [Client Features explained](https://code.visualstudio.com/docs/extensionAPI/language-support), VS Code
 - [CQuery C/C++ language server](https://github.com/cquery-project/cquery)
+- [Feature required/provided)](Feature)
+- [Filter](filter)
 - [Language Server Protocol](https://microsoft.github.io/language-server-protocol/)
 - Menu
   - [Menu File](MenuFile)

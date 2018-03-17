@@ -23,6 +23,8 @@ I would appreciate if you send me your knowledge for this glossary.
 - [CQuery C/C++ language server](https://github.com/cquery-project/cquery)
 - [Current Implementations](http://langserver.org/)
 - [Example Language Server](https://code.visualstudio.com/docs/extensions/example-language-server)
+- [Feature required/provided)](Feature)
+- [Filter](filter)
 - [JSON-RPC](http://www.jsonrpc.org/specification)
 - [JSON-RPC Wiki](https://de.wikipedia.org/wiki/JSON-RPC)
 - [Language Server Protocol](https://microsoft.github.io/language-server-protocol/)

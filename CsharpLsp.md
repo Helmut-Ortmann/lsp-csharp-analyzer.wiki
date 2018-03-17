@@ -34,6 +34,8 @@ Before getting a new release
 
 - [CQuery experiences](CQuery)
 - [CQuery C/C++ language server](https://github.com/cquery-project/cquery)
+- [Feature required/provided)](Feature)
+- [Filter](filter)
 - [Language Server Protocol](https://microsoft.github.io/language-server-protocol/)
 - [C# LSP implementation](CsharpLsp)
 - Menu
