@@ -20,7 +20,14 @@
          - Build CQuery
          - Document prerequisites
 - LSP Analyzer
-  - Build and run    
+  - Build and run  
+
+
+
+## Used components
+
+-  [OmniSharp/csharp-language-server-protocol](https://github.com/OmniSharp/csharp-language-server-protocol)
+   -  SHA: 20b3af2f1a9d37fccc7de4a1b0cc545a0e9f5f5e  
 
 
 
